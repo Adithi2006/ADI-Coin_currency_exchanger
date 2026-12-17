@@ -1,0 +1,3 @@
+import { ArrowDownRight, ArrowUpRight, Coins, Gem, ShieldCheck, Zap } from 'lucide-react';
+const icons = { balance: Gem, supply: Coins, activity: Zap, health: ShieldCheck };
+export function StatCard({ type, label, value, note, change }: { type: keyof typeof icons; label: string; value: string; note: string; change?: string }) { const Icon = icons[type]; return <article className="stat-card"><div className={`stat-icon ${type}`}><Icon size={18} /></div><div className="stat-label">{label}</div><strong>{value}</strong><div className="stat-note">{change && <span className={change.startsWith('-') ? 'negative' : 'positive'}>{change.startsWith('-') ? <ArrowDownRight size={13} /> : <ArrowUpRight size={13} />}{change}</span>}{note}</div></article>; }

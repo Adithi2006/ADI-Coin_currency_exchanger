@@ -1,0 +1,19 @@
+{
+  "network": "31337",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "adiCoin": "0x84eA74d481Ee0A5332c457a4d796187F6Ba67fEB",
+  "exchange": "0x4826533B4897376654Bb4d4AD88B7faFD0C98528",
+  "faucet": "0x99bbA657f2BbC93c02D617f8bA121cB8Fc104Acf",
+  "mocks": {
+    "mUSD": "0x9E545E3C0baAB3E08CdfD552C960A1050f373042",
+    "mINR": "0x1613beB3B2C4f22Ee086B2b38C1476A3cE7f78E8",
+    "mEUR": "0xf5059a5D33d5853360D16C683c16e67980206f36",
+    "mGBP": "0x998abeb3E57409262aE5b751f60747921B33613E"
+  },
+  "pools": {
+    "mUSD": 1,
+    "mINR": 2,
+    "mEUR": 3,
+    "mGBP": 4
+  }
+}
